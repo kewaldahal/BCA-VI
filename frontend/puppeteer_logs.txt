@@ -1,0 +1,4 @@
+CONSOLE [debug]: [vite] connecting...
+CONSOLE [debug]: [vite] connected.
+CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+CONSOLE [verbose]: [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
